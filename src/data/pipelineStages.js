@@ -1,0 +1,58 @@
+export const pipelineStages = [
+  {
+    key: "trainee",
+    number: "01",
+    label: "Stage 1 of 4",
+    title: "Trainee",
+    subcopy: "Learn. Explore. Build your foundation.",
+    description: "Start with foundations, tools, workflows, technical discipline, and guided practice.",
+    checklist: ["Core concepts", "Tools and workflows", "Hands-on labs", "Mini project"],
+    ui: ["Understand", "Practice", "Build", "Grow"],
+    image: {
+      desktop: "/images/story/generated/trainee-desktop.png",
+      mobile: "/images/story/generated/trainee-mobile.png",
+    },
+  },
+  {
+    key: "internee",
+    number: "02",
+    label: "Stage 2 of 4",
+    title: "Internee",
+    subcopy: "Contribute under guidance. Build real skills.",
+    description: "Assist on meaningful tasks, learn through feedback, and create portfolio evidence through supervised execution.",
+    checklist: ["Supervised tasks", "Feedback cycles", "Portfolio pieces", "Small deliverables"],
+    ui: ["TODO", "IN PROGRESS", "REVIEW", "DONE"],
+    image: {
+      desktop: "/images/story/generated/internee-desktop.png",
+      mobile: "/images/story/generated/internee-mobile.png",
+    },
+  },
+  {
+    key: "shadow",
+    number: "03",
+    label: "Stage 3 of 4",
+    title: "Shadow",
+    subcopy: "Observe. Learn. Absorb. Grow through experience.",
+    description: "Shadow real professionals to understand how experts think, communicate, review, decide, and execute.",
+    checklist: ["Project reviews", "Client/project thinking", "Code or workflow review", "Professional communication", "Decision-making standards"],
+    ui: ["Sprint progress", "Code review", "System design", "Workflow"],
+    image: {
+      desktop: "/images/story/generated/shadow-desktop.png",
+      mobile: "/images/story/generated/shadow-mobile.png",
+    },
+  },
+  {
+    key: "expert",
+    number: "04",
+    label: "Stage 4 of 4",
+    title: "Expert",
+    subcopy: "Mission ready. Impact driven.",
+    description: "Not just course-complete. Groomed, disciplined, technically capable, and ready to contribute professionally.",
+    checklist: ["Projects delivered", "Skills validated", "Systems built", "Confidence gained"],
+    ui: ["Projects", "Skills", "Systems", "Confidence"],
+    image: {
+      desktop: "/images/story/generated/expert-desktop.png",
+      mobile: "/images/story/generated/expert-mobile.png",
+    },
+  },
+];
